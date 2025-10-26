@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: SpringOAuthwithGoogleConsent
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            client-id: Ov23liP8Pm032o1bRnUM
+            client-secret: fb59f464262e4f41f9d04c7e77dfb6006a23b59c
+            redirect-uri: http://localhost:2080/login/oauth2/code/github
